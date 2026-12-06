@@ -2,6 +2,10 @@
 
 [![tests](https://github.com/rahul21chavan/sas-to-pyspark-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/rahul21chavan/sas-to-pyspark-agent/actions/workflows/tests.yml)
 
+![Rule-based agent output for examples/employees.sas](docs/screenshot.png)
+
+<sub>Rule-based agent output for examples/employees.sas.</sub>
+
 This project is a **multi-agent AI-powered translator** that converts **SAS code into PySpark**, using:
 - ✅ Rule-based parsing and mapping logic
 - 🤖 Gemini API (via `google-generativeai`)
